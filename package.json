@@ -17,7 +17,7 @@
     "check": "bun --cwd apps/web tsr generate && vp check"
   },
   "devDependencies": {
-    "vite-plus": "^0.2.1"
+    "vite-plus": "^0.2.9"
   },
   "overrides": {
     "devalue": ">=5.3.2",
