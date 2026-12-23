@@ -31,3 +31,8 @@ vitest directly.
 
 - `apps/web` — TanStack Start + Nitro app (React 19, Tailwind v4, Three.js).
 - `packages/brand` — shared brand components (`@henrikkvamme/brand`, built with Rollup).
+
+## Deploy
+
+- A push to `main` deploys. Nixpacks builds `packages/brand` first, then `apps/web`.
+- `VITE_*` values are fixed at build time. Change them in the host's environment, then redeploy.
